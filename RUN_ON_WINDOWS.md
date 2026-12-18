@@ -49,3 +49,21 @@ answer, press أعرفها, and the progress bar moves. `TESTING.md` has the ful
 
 If the app does not install, check that the emulator finished booting (`pico-cli emulator status`
 or `adb devices`) and try again.
+
+## Record the demo video (must be under 3 minutes)
+
+While the app is open in the emulator:
+
+```powershell
+pico-cli capture record -o .\mudhakir-demo.mp4
+```
+
+Then do these five shots in one take, about 60 to 90 seconds in total:
+
+1. The lesson list, saying what the app is in one sentence.
+2. Open الخلية and read the first question out loud.
+3. Tap the card, read the answer, press أعرفها.
+4. Do one more card with راجعها, then show the progress bar moving.
+5. Press رجوع, point at the saved count on the lesson row, and say that progress is kept.
+
+Upload it to YouTube unlisted or public and put the link in the repo description and on the portal.
