@@ -23,8 +23,9 @@ the decks ship inside the APK, so it works offline and starts instantly.
 - Compiles against the PICO Spatial SDK BOM `6.3.4` (`compileSdk 35`, `minSdk 35`).
 - 8 JVM unit tests cover the session logic and pass with `./gradlew test`.
 - Built and signed release APK: see the Releases tab.
-- Not yet run on a PICO headset or the PICO Emulator. The run steps below are the acceptance
-  test; a run-through on the emulator is the next step before any submission.
+- Not yet run on a PICO headset or the PICO Emulator. PICO ships the emulator only for Windows and
+  macOS, so the run has to happen on one of those machines: `RUN_ON_WINDOWS.md` is a ten-minute
+  checklist for it. The run steps below are the acceptance test.
 
 ## Requirements
 
